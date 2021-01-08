@@ -1,4 +1,4 @@
 Welcome to the testrepo wiki!
 
 [[/images/logo_give1.png|Heart]]
-[[/images2/launch.jpg|rocket]]
+[[/images1/logo.png|heart2]]
